@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Animated Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background">
+  <span></span><span></span><span></span><span></span>
+</div>
+<div class="war-zone" id="warZone"></div>
+<div class="laser-layer" id="laserLayer"></div>
+<div class="pulse-layer"></div>
+
+<div class="calculator">
+  <div class="display">
+    <div id="history"></div>
+    <div id="display">0</div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="clearAll()">AC</button>
+    <button onclick="deleteLast()">⌫</button>
+    <button onclick="append('(')">(</button>
+    <button onclick="append(')')">)</button>
+
+    <button onclick="func('sin')">sin</button>
+    <button onclick="func('cos')">cos</button>
+    <button onclick="func('tan')">tan</button>
+    <button onclick="append('/')">÷</button>
+
+    <button onclick="func('log')">log</button>
+    <button onclick="func('sqrt')">√</button>
+    <button onclick="append('**')">xʸ</button>
+    <button onclick="append('*')">×</button>
+
+    <button onclick="append('7')">7</button>
+    <button onclick="append('8')">8</button>
+    <button onclick="append('9')">9</button>
+    <button onclick="append('-')">−</button>
+
+    <button onclick="append('4')">4</button>
+    <button onclick="append('5')">5</button>
+    <button onclick="append('6')">6</button>
+    <button onclick="append('+')">+</button>
+
+    <button onclick="append('1')">1</button>
+    <button onclick="append('2')">2</button>
+    <button onclick="append('3')">3</button>
+    <button class="equals" onclick="calculate()">=</button>
+
+    <button class="zero" onclick="append('0')">0</button>
+    <button onclick="append('.')">.</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
